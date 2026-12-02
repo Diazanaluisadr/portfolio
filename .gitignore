@@ -1,0 +1,24 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# JavaScript / TypeScript
+node_modules/
+dist/
+build/
+coverage/
+.next/
+# Local environment
+.DS_Store
+Thumbs.db
+*.log
